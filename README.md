@@ -1,8 +1,8 @@
 # Hi, I'm Han Qiao 👋
 
-📍 **Singapore** | 🐘 **Backend Branching @ [Supabase](https://github.com/supabase)** | 🧪 **Postgres + agents**
+📍 **Singapore** | 🐘 **Backend Branching @ [Supabase](https://github.com/supabase)** | 🧪 **Postgres + agents + robots**
 
-Building Postgres-native infrastructure: agent harnesses, media processing, and remote execution — all inside the database.
+Building Postgres-native infrastructure: agent harnesses, robot control, media processing, and remote execution — all inside the database.
 
 ![Postgres](https://img.shields.io/badge/-Postgres-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -12,8 +12,9 @@ Building Postgres-native infrastructure: agent harnesses, media processing, and 
 
 ## Start Here
 
+- 🦾 **[OpenArm](https://github.com/sweatybridge/OpenArm)** - full-stack control, vision, and teleop for the Seeed reBot B601-RS arm
 - 🌍 **[OpenWorld](https://github.com/sweatybridge/OpenWorld)** - Postgres-resident agent harness for world, language, and vision models
-- 🔌 **[supabase/mcp](https://github.com/supabase/mcp)** (2.9k+ stars) - connect Supabase to your AI assistants
+- 🔌 **[supabase/mcp](https://github.com/supabase/mcp)** (3k+ stars) - connect Supabase to your AI assistants
 - 🖥️ **[supabase/cli](https://github.com/supabase/cli)** (2.4k+ stars) - manage migrations, edge functions, and local Supabase
 - 📸 **[pg_bager](https://github.com/sweatybridge/pg_bager)** - inline PNG/GIF in `psql` results
 - 🎞️ **[pg_ffmpeg](https://github.com/sweatybridge/pg_ffmpeg)** - FFmpeg media processing inside Postgres
@@ -25,8 +26,15 @@ Building Postgres-native infrastructure: agent harnesses, media processing, and 
 
 - 🌍 **[OpenWorld](https://github.com/sweatybridge/OpenWorld)** - multiplayer agents in group chats; every turn runs as a durable Postgres workflow with replayable message rows
 
+### Robotics
+
+- 🦾 **[OpenArm](https://github.com/sweatybridge/OpenArm)** - multi-arm stack for reBot B601-RS + SO-101: Rust edge players on Raspberry Pi, vision/VLM planning host, Postgres kinematics, and browser WebRTC teleop
+- 🤖 **[pg_unitree_r1](https://github.com/sweatybridge/pg_unitree_r1)** - Unitree R1 gateway in a Postgres background worker, with a 500 Hz low-level DDS control thread
+- 🛰️ **[pg_ros2](https://github.com/sweatybridge/pg_ros2)** - ROS 2 Humble graph snapshots (nodes, topics, parameters) kept in ordinary Postgres tables
+
 ### Postgres Extensions
 
+- 📡 **[pg_webrtc](https://github.com/sweatybridge/pg_webrtc)** - early-stage WebRTC primitives for Postgres, built with pgrx and webrtc-rs
 - 🔐 **[pg_ssh](https://github.com/sweatybridge/pg_ssh)** - one-shot exec, key generation, and pooled SSH transports from inside the database
 - 🎞️ **[pg_ffmpeg](https://github.com/sweatybridge/pg_ffmpeg)** - `media_info`, `thumbnail`, and `transcode` for `bytea` media, built with [pgrx](https://github.com/pgcentralfoundation/pgrx)
 - 📸 **[pg_bager](https://github.com/sweatybridge/pg_bager)** - a narrow `psql` pager filter that renders image-shaped `bytea` inline (Kitty, iTerm2, Sixel)
